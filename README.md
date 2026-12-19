@@ -1,5 +1,5 @@
 # Employee Management System (MERN)  
-
+  
 A complete, production-structured Employee Management System built with the MERN stack (MongoDB, Express.js, React.js, Node.js). Features JWT authentication with role-based access control, full CRUD operations for employees, a professional HR dashboard with statistics, search, filtering, pagination, and responsive design.
 
 ## Tech Stack

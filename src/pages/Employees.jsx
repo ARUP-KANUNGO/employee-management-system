@@ -58,8 +58,7 @@ export default function Employees() {
         sortBy,
         sortOrder,
       })
-      setData({ employees: res.data.employees, pagination: res.data.pagination })
-    } catch (err) {
+        setData({ employees: res.data, pagination: res.meta?.pagination })    } catch (err) {
       setError(err.message || 'Failed to load employees')
     } finally {
       setLoading(false)

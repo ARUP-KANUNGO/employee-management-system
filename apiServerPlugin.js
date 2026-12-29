@@ -1,15 +1,13 @@
 import { MongoMemoryServer } from 'mongodb-memory-server'
-import mongoose from 'mongoose'
+import { connectDatabase } from './server/src/config/database.js'
 
 let mongoServer = null
 let connected = false
 
 async function ensureDb() {
   if (connected) return
-  mongoServer = await MongoMemoryServer.create()
-  const uri = mongoServer.getUri()
-  mongoose.set('strictQuery', true)
-  await mongoose.connect(uri)
+  const uri = process.env.MONGODB_URI || (await MongoMemoryServer.create()).getUri()
+  await connectDatabase(uri)
   connected = true
   console.log('[vite-plugin-api] MongoDB Memory Server connected at', uri)
 }

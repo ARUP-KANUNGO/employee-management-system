@@ -26,7 +26,7 @@ A complete, production-structured Employee Management System built with the MERN
 - Responsive sidebar navigation and professional SaaS-style UI
 - Helmet security headers, CORS, rate limiting on auth routes
 - Centralized error handling and input validation
-
+   
 ## Project Structure
 
 ```
